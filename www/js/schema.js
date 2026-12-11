@@ -142,6 +142,7 @@ export const SETTINGS_SCHEMA = {
         { key: "password", label: "Password", type: "password", default: "" },
         { key: "primary_name", label: "Primary channel name", type: "text", default: "primary" },
         { key: "secondary_name", label: "Secondary channel name", type: "text", default: "secondary" },
+        { key: "rtp_payload_max", label: "Max RTP payload (bytes, 1100-1200 for WebRTC relay)", type: "int", default: 1200, min: 500, max: 1400 },
     ],
     mqtt: [
         { key: "enable", label: "Enable MQTT client", type: "bool", default: false },
